@@ -4,9 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "build": "babel src -d dist",
-    "start": "npm run build && better-npm-run prod",
-    "dev": "better-npm-run dev",
+    "build": "node init && babel src -d dist",
+    "start": "node init && npm run build && better-npm-run prod",
+    "dev": "node init && better-npm-run dev",
     "test": "better-npm-run test"
   },
   "betterScripts": {
